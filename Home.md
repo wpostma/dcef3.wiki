@@ -2,10 +2,10 @@
 
 [DCEF Installation](DCEF Installation)
 
-[DCEF Tutorial]
+[DCEF Tutorial](DCEF Tutorial)
 
-[DCEF Reference]
+[DCEF Reference](DCEF Reference)
 
-[Resources and Links]
+[Resources and Links](Resources and Links)
 
 
